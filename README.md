@@ -1,4 +1,4 @@
-# Butterfly — Free Stock Market Learning App, Paper Trading & Crash Simulator (India)
+# Butterfly — Free Stock Market Learning App, Company Analysis & Crash Replay (India)
 
 [![Live App](https://img.shields.io/badge/Launch%20Free%20App-butterfly--apk.pages.dev-10B981?style=for-the-badge)](https://butterfly-apk.pages.dev/)
 [![Curriculum](https://img.shields.io/badge/Academy-121%20Free%20Chapters-4F46E5?style=for-the-badge)](./CURRICULUM.md)
